@@ -1,0 +1,118 @@
+/* === GLOBAL DARK NAVY THEME === */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d1b2a;
+    color: #e0e6ed;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding-top: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #1b263b;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #e0e6ed;
+}
+
+.navbar a {
+    color: #e0e6ed;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.navbar a:hover {
+    color: #76a9fa;
+}
+
+/* Cards */
+.card {
+    background: #1b263b;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.45);
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #3a6ea5;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #5888c7;
+}
+
+.btn-danger {
+    background: #c62828;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background: #e53935;
+}
+
+.btn-warning {
+    background: #e0a10b;
+    color: #fff;
+}
+
+.btn-warning:hover {
+    background: #ffbf1a;
+}
+
+/* Form input */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #415a77;
+    background: #0d1b2a;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+table th {
+    background: #1b263b;
+    padding: 12px;
+    text-align: left;
+    color: #76a9fa;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #415a77;
+    color: #e0e6ed;
+}
+
+table tr:hover {
+    background: #162231;
+}
